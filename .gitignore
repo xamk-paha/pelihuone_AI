@@ -1,0 +1,61 @@
+# docs/versiohallinta.md, "Mitä ei repoon" — sama lista koneluettavana.
+
+# Viitemateriaali
+05-Pelihuone/
+
+# Käännöstulos ja editorit
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.suo
+TestResults/
+
+# Tietokanta
+*.db
+*.db-shm
+*.db-wal
+
+# Salaisuudet ja konekohtaiset asetukset
+.env
+.env.*
+appsettings.*.local.json
+secrets.json
+*.pfx
+*.key
+
+# Kehitysympäristön sähköpostit (docs/testaus.md, Kiinteä kello ajossa)
+.dev-mail/
+
+# Editori
+.vscode/
+
+## Visual Studio / IDE
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+## Scripts & Setup
+setup-workspace.ps1
+*.ps1
+
+## OS generated
+.DS_Store
+Thumbs.db
+desktop.ini
+
